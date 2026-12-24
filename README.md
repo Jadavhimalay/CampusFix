@@ -19,7 +19,7 @@ CampusFix is a Java Swing desktop application for reporting and tracking campus 
 Use Maven 3.9+, MySQL 8.4 and a JDK matching the compiler level in [pom.xml](pom.xml). The reference project uses JDK 26. Check the Java installation Maven sees with `mvn -v`.
 
 1. Open the folder containing `pom.xml` in your IDE.
-2. For a new installation, create an empty MySQL database named `campusfix_db`. Select it in MySQL Workbench and run [database/schema.sql](database/schema.sql) once. It supplies sample departments. If you already have a working database, keep it and review the schema separately.
+2. For a new installation, create an empty MySQL database named `campusfix_db`. Select it in MySQL Workbench and run [Database.sql](src/main/java/com/campusfix/Database.sql) once. It supplies sample departments. If you already have a working database, keep it and review the schema separately.
 3. Configure [DatabaseConnection](src/main/java/com/campusfix/config/DatabaseConnection.java) for your local database. With the environment-based configuration, use these variables in the IDE run configuration for each entry point.
 
    | Variable | Value |
