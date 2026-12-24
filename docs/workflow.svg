@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318">
+<title>CampusFix example ticket from submission to resolution</title>
+<rect width="960" height="318" rx="20" fill="#10273d"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f6faff">
+<g transform="translate(36 33)" stroke="#70e1c8" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M2 14L25 2L48 14H2 M9 21V38 M20 21V38 M31 21V29 M42 21V25 M3 44H24 M31 40L37 46L50 32"/>
+</g>
+<text x="102" y="70" font-size="36" font-weight="700">CampusFix</text>
+<text x="922" y="62" text-anchor="end" font-size="15" fill="#70e1c8" letter-spacing="2">SAMPLE TICKET   /   CF-42</text>
+<text x="37" y="121" font-size="24">“The tap is leaking outside Lab 2.”</text>
+<path d="M48 175H898" stroke="#3d6076" stroke-width="3"/>
+<g fill="#70e1c8"><circle cx="48" cy="175" r="8"/><circle cx="278" cy="175" r="8"/><circle cx="508" cy="175" r="8"/><circle cx="738" cy="175" r="8"/></g>
+<g fill="#70e1c8" font-size="14" letter-spacing="2">
+<text x="38" y="215">01   STUDENT</text><text x="268" y="215">02   ADMIN</text><text x="498" y="215">03   STAFF</text><text x="728" y="215">04   STUDENT</text>
+</g>
+<g font-size="20" font-weight="600">
+<text x="38" y="248">Reports a leak</text><text x="268" y="248">Assigns the ticket</text><text x="498" y="248">Records the fix</text><text x="728" y="248">Rates the service</text>
+</g>
+<g fill="#bbcedd" font-size="16">
+<text x="38" y="277">Plumbing · Lab 2</text><text x="268" y="277">Facilities team</text><text x="498" y="277">Leak repaired</text><text x="728" y="277">Feedback saved</text>
+</g></g></svg>
